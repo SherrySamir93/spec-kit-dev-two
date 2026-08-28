@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the Pythagorean theorem and how do you use it?",
+    "answer": "The Pythagorean theorem states that in a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c². You use it to find a missing side length when you know the other two. For example, if a = 3 and b = 4, then c = √(9 + 16) = 5."
+  },
+  {
+    "question": "How do you calculate the area of a circle?",
+    "answer": "The area of a circle is calculated using the formula A = πr², where r is the radius of the circle and π (pi) is approximately 3.14159. For example, a circle with radius 5 cm has an area of π × 25 ≈ 78.54 cm². Remember to use the radius, not the diameter."
+  },
+  {
+    "question": "What is photosynthesis and why is it important for life on Earth?",
+    "answer": "Photosynthesis is the process by which plants, algae, and some bacteria convert sunlight, water, and carbon dioxide into glucose and oxygen. The overall equation is: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. It is important because it produces the oxygen we breathe and forms the base of almost all food chains on Earth."
+  },
+  {
+    "question": "What causes a solar eclipse and how often does one occur?",
+    "answer": "A solar eclipse occurs when the Moon passes directly between the Earth and the Sun, blocking sunlight from reaching part of the Earth. A total solar eclipse, where the Moon completely covers the Sun, can only be seen from a narrow path on Earth's surface. Total solar eclipses occur somewhere on Earth roughly every 18 months, but any given location sees one only about once every 375 years."
+  },
+  {
+    "question": "When did the First World War begin and what were the main causes?",
+    "answer": "The First World War began on 28 July 1914. The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo on 28 June 1914. The underlying causes included militarism, a complex web of alliances between European powers, imperial competition, and rising nationalism across Europe. These factors combined to turn a regional conflict into a global war."
+  },
+  {
+    "question": "Who was the first President of the United States and when did he serve?",
+    "answer": "George Washington was the first President of the United States. He served two terms from 1789 to 1797. Washington was unanimously elected by the Electoral College and is celebrated for establishing many of the traditions and precedents of the American presidency, including voluntarily stepping down after two terms."
+  },
+  {
+    "question": "What is the main theme of Romeo and Juliet by Shakespeare?",
+    "answer": "The main theme of Romeo and Juliet is the destructive power of love when it conflicts with family loyalty and social division. Shakespeare explores how the intense, passionate love between Romeo and Juliet is ultimately destroyed not only by fate but by the longstanding feud between their families, the Montagues and the Capulets. The play also explores themes of youth versus age, individual will versus social expectation, and the consequences of hatred."
+  },
+  {
+    "question": "Who wrote the novel 1984 and what is it about?",
+    "answer": "The novel 1984 was written by George Orwell and published in 1949. It is set in a dystopian totalitarian society called Oceania, ruled by a party led by the figurehead Big Brother. The story follows Winston Smith, a low-ranking party member who begins to question the regime and seeks forbidden truth and love. The novel explores themes of surveillance, propaganda, the manipulation of truth, and the destruction of individual freedom."
+  },
+  {
+    "question": "What is the longest river in the world and where is it located?",
+    "answer": "The Nile River in Africa is traditionally considered the longest river in the world, stretching approximately 6,650 kilometres from its source in the Great Lakes region of central Africa to its delta on the Mediterranean Sea in Egypt. Some measurements suggest the Amazon River in South America may be longer, but the Nile retains the title in most geographical references. The Nile has been vital to the civilisations of northeastern Africa for thousands of years."
+  },
+  {
+    "question": "On which continent is the Sahara Desert located and how large is it?",
+    "answer": "The Sahara Desert is located on the African continent, spanning across the northern part of Africa. It is the largest hot desert in the world, covering approximately 9.2 million square kilometres — roughly the size of the United States. The Sahara stretches across eleven countries including Algeria, Chad, Egypt, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia, and Western Sahara."
+  }
+]
